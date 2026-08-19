@@ -15,6 +15,9 @@ Total processing time   : 1602.2455 seconds
 
 
 
+
+
+
 $ python3 02pipeLine.py 
 --- 1. MASK PREPARATION ---
 File maskFace.npy generated successfully (values 0 and 1).
@@ -35,6 +38,10 @@ Centroid saved: PriyankaChopraTrainMc.npy / .png
 
 --- PIPELINE SUCCESSFULLY COMPLETED ---
 Total execution duration: 0.15 seconds
+
+
+
+
 
 
 
@@ -122,6 +129,9 @@ AlexandraDaddario       1.00      0.60      0.75        10
 
 
 
+
+
+
 $ python3 04centroidPrediction.py 
 --- LOADING AND PREPARING CENTROIDS ---
 
@@ -149,17 +159,5 @@ AlexandraDaddario       0.90      0.90      0.90        10
 
 
 
-Simarpreet Singh
 
-Face Recognition Dataset
-Celeb Face Recognition Dataset
-
-https://www.kaggle.com/datasets/cybersimar08/face-recognition-dataset
-
-["AkshayKumar",
-"AlexandraDaddario",
-"BradPitt",
-"CharlizeTheron",
-"DwayneJohnson",
-"PriyankaChopra" ]
 
