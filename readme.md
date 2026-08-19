@@ -9,7 +9,7 @@ In this project, I share the feedback and experience of creating a "homemade" fa
 - Centroid classification and weighted $L_2$ distance
 - Comparison with a lightweight CNN model (Keras / TensorFlow)
 
-📄 **[Read full technical details (PDF)](docREADME_EN.pdf)**
+**[Read full technical details (PDF)](docREADME_EN.pdf)**
 
 ---
 
@@ -24,4 +24,4 @@ Dans ce projet, je partage le retour d'expérience de la création d'un pipeline
 - Classification par centroïdes et distance $L_2$ pondérée
 - Comparaison avec un modèle CNN léger (Keras / TensorFlow)
 
-📄 **[Lire les détails techniques complets (PDF)](docREADME_FR.pdf)**
+**[Lire les détails techniques complets (PDF)](docREADME_FR.pdf)**
